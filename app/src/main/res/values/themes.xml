@@ -1,0 +1,48 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Speed" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/speed_accent</item>
+        <item name="colorPrimaryVariant">@color/speed_accent_dark</item>
+        <item name="colorOnPrimary">@color/speed_ink</item>
+        <item name="colorSecondary">@color/speed_secondary</item>
+        <item name="colorSecondaryVariant">@color/speed_secondary_dark</item>
+        <item name="colorOnSecondary">@color/speed_ink</item>
+        <item name="colorError">@color/speed_danger</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorSurface">@color/speed_surface</item>
+        <item name="colorOnSurface">@color/speed_text</item>
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="android:statusBarColor">@color/speed_bg</item>
+        <item name="android:navigationBarColor">@color/speed_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="29">false</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Speed.BottomSheetDialog</item>
+    </style>
+
+    <style name="ThemeOverlay.Speed.Toolbar" parent="ThemeOverlay.MaterialComponents.ActionBar">
+        <item name="colorControlNormal">@color/white</item>
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/speed_text_dim</item>
+    </style>
+
+    <style name="ThemeOverlay.Speed.BottomSheetDialog" parent="ThemeOverlay.MaterialComponents.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Speed.BottomSheet.Modal</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:statusBarColor">@color/speed_bg</item>
+        <item name="android:navigationBarColor">@color/speed_bg</item>
+    </style>
+
+    <style name="Speed.BottomSheet.Modal" parent="Widget.MaterialComponents.BottomSheet.Modal">
+        <item name="backgroundTint">@color/speed_surface</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Speed.BottomSheet</item>
+    </style>
+
+    <style name="ShapeAppearance.Speed.BottomSheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+</resources>

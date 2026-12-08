@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="speed_bg">#FF0A1120</color>
+    <color name="speed_bg_end">#FF13233C</color>
+    <color name="speed_surface">#FF14213A</color>
+    <color name="speed_card">#E6142138</color>
+    <color name="speed_accent">#FF4DA3FF</color>
+    <color name="speed_accent_dark">#FF2C7BE5</color>
+    <color name="speed_secondary">#FF2DD4BF</color>
+    <color name="speed_secondary_dark">#FF0F9C8B</color>
+    <color name="speed_success">#FF4ADE80</color>
+    <color name="speed_danger">#FFFF5A5F</color>
+    <color name="overlay_red">#FFFF1A1A</color>
+    <color name="overlay_red_dark">#FF8E0000</color>
+    <color name="speed_ink">#FF071120</color>
+    <color name="speed_text">#FFFFFFFF</color>
+    <color name="speed_text_dim">#FFA9B6C9</color>
+    <color name="speed_stroke">#26FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

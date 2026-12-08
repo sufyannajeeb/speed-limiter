@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Car body -->
+    <path android:pathData="M32,76C31,71 32,66 34,61L38,51C40,45.5 46,41.5 54,41.5C62,41.5 68,45.5 70,51L74,61C76,66 77,71 76,76C75.6,77.6 74,78.6 72,78.6L36,78.6C34,78.6 32.4,77.6 32,76Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="41.5"
+                android:endX="54"
+                android:endY="78.6"
+                android:type="linear">
+                <item
+                    android:color="#FFF7FAFF"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFAFC0D8"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Lower bumper -->
+    <path
+        android:fillColor="#FF16233A"
+        android:pathData="M32.3,72.8L75.7,72.8L76,76C75.6,77.6 74,78.6 72,78.6L36,78.6C34,78.6 32.4,77.6 32,76Z" />
+
+    <!-- Lower body highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36.5,76.9L71.5,76.9"
+        android:strokeColor="#FF2A3E5C"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.1" />
+
+    <!-- Side mirrors -->
+    <path
+        android:fillColor="#FFD3DEEC"
+        android:pathData="M39,54L34,52.8C33,52.6 33,51.4 34,51.2L39,50Z" />
+    <path
+        android:fillColor="#FFD3DEEC"
+        android:pathData="M69,54L74,52.8C75,52.6 75,51.4 74,51.2L69,50Z" />
+
+    <!-- Windshield -->
+    <path
+        android:fillColor="#FF0B1A30"
+        android:pathData="M43,59.5C44.5,51.5 48.5,46.8 54,46.8C59.5,46.8 63.5,51.5 65,59.5L61.6,62C59,57.8 57,56.8 54,56.8C51,56.8 49,57.8 46.4,62Z" />
+
+    <!-- Windshield highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M46.7,53.2C48.1,49 50.6,47.6 54,47.4"
+        android:strokeColor="#FF3D6EA8"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.1" />
+
+    <!-- Headlights -->
+    <path
+        android:fillColor="#FF7CC4FF"
+        android:pathData="M35.5,64.5L45.5,63L46.5,68.5L36.5,69.8Z" />
+    <path
+        android:fillColor="#FF7CC4FF"
+        android:pathData="M72.5,64.5L62.5,63L61.5,68.5L71.5,69.8Z" />
+    <path
+        android:fillColor="#FFEAF4FF"
+        android:pathData="M37.5,65.5L44.4,64.4L45,67.3L38,68.1Z" />
+    <path
+        android:fillColor="#FFEAF4FF"
+        android:pathData="M70.5,65.5L63.6,64.4L63,67.3L70,68.1Z" />
+
+    <!-- Grille -->
+    <path
+        android:fillColor="#FF060E1A"
+        android:pathData="M47.5,71.5L60.5,71.5L59.8,76.8L48.2,76.8Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M50.8,72.5L50.6,76M54,72.5L54,76M57.2,72.5L57.4,76"
+        android:strokeColor="#FF1E3350"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.1" />
+
+    <!-- Speedometer arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M26,56A28,28 0 0 1 54,28"
+        android:strokeColor="#FF4DA3FF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.6" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,28A28,28 0 0 1 82,56"
+        android:strokeColor="#FF2DD4BF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.6" />
+
+    <!-- Red limit marker on the dial -->
+    <path
+        android:fillColor="#FFFF5A5F"
+        android:pathData="M73.8,36.2m-2.7,0a2.7,2.7 0 1,0 5.4,0a2.7,2.7 0 1,0 -5.4,0" />
+
+</vector>

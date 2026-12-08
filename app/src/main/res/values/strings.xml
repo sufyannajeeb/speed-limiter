@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Speed Alert</string>
+    <string name="app_subtitle">GPS speed · limit alerts</string>
+
+    <string name="zero">0</string>
+    <string name="speed_unit">km/h</string>
+    <string name="gps_idle">GPS idle</string>
+    <string name="gps_searching">Searching for GPS…</string>
+    <string name="gps_locked">GPS lock acquired</string>
+    <string name="gps_fix">GPS lock · ±%1$.0f m</string>
+    <string name="gps_disabled">GPS is off — turn on location</string>
+
+    <string name="over_banner_title">SLOW DOWN</string>
+    <string name="over_banner_subtitle">You are over the speed limit</string>
+    <string name="over_by">%1$d km/h over</string>
+
+    <string name="overlay_title">OVERSPEED</string>
+    <string name="overlay_limit">Speed limit %1$d km/h</string>
+    <string name="overlay_message">Slow down now — you are over the speed limit.</string>
+    <string name="overlay_dismiss">Dismiss</string>
+
+    <string name="fullscreen_alert_label">Full-screen overspeed alert</string>
+    <string name="fullscreen_alert_hint">Shows a full-screen red warning over other apps while you are over the limit. Requires the \"Display over other apps\" permission.</string>
+    <string name="overlay_menu">Display over other apps</string>
+    <string name="overlay_permission_title">Allow full-screen alert</string>
+    <string name="overlay_permission_message">To show the full-screen red overspeed warning while you drive with other apps open, allow Speed Alert to display over other apps.</string>
+    <string name="overlay_permission_allow">Allow</string>
+    <string name="overlay_permission_not_now">Not now</string>
+    <string name="overlay_already_enabled">Full-screen alert is already allowed</string>
+    <string name="overlay_permission_needed">Allow \"Display over other apps\" to use the full-screen alert</string>
+    <string name="alert_limit_label">Alert limit</string>
+    <string name="difference_label">Deviation</string>
+    <string name="delta_over">+%1$d km/h</string>
+    <string name="delta_within">Within limit</string>
+    <string name="limit_format">%1$d km/h</string>
+    <string name="edit">Edit</string>
+
+    <string name="status_ready">Ready</string>
+    <string name="status_within">Within limit</string>
+    <string name="status_over">Over limit</string>
+
+    <string name="start_tracking">Start tracking</string>
+    <string name="stop_tracking">Stop tracking</string>
+    <string name="main_hint">Speed Alert keeps measuring speed in the background. While you stay over the limit it repeats the alert at your chosen interval, and a banner notification appears even when the app is closed. Keep GPS on for reliable alerts.</string>
+
+    <string name="settings_title">Alert settings</string>
+    <string name="section_speed_limit">Speed limit</string>
+    <string name="speed_limit_hint">Speed limit (km/h)</string>
+    <string name="section_repeat">Alert repeat</string>
+    <string name="repeat_switch">Repeat while over limit</string>
+    <string name="repeat_every">Every %1$d s</string>
+    <string name="repeat_off">Off</string>
+    <string name="section_sound">Alert sound</string>
+    <string name="section_screen_alert">Screen alert</string>
+    <string name="alert_sound_label">Alert sound</string>
+    <string name="default_audio">Default alert tone</string>
+    <string name="custom_audio">Selected audio</string>
+    <string name="choose_file">Choose audio</string>
+    <string name="use_default">Default</string>
+    <string name="play_test">Play test</string>
+    <string name="vibrate_label">Vibrate on alert</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="invalid_limit">Enter a speed between 5 and 300 km/h</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="audio_hint">The alert plays on the alarm channel, so it is heard even when the phone is on silent. You can pick any audio file stored on this phone.</string>
+
+    <string name="notification_title">Speed Alert</string>
+    <string name="notification_channel_name">Speed tracking</string>
+    <string name="notification_channel_description">Shows the current speed while Speed Alert is tracking in the background.</string>
+    <string name="notification_speed">%1$d km/h · limit %2$d km/h</string>
+    <string name="notification_over_limit">%1$d km/h — over the %2$d km/h limit</string>
+    <string name="notification_searching">Searching for GPS · limit %1$d km/h</string>
+    <string name="notification_gps_off">GPS is off — turn on location</string>
+    <string name="action_stop">Stop</string>
+
+    <string name="notification_channel_alert_name">Speed limit alerts</string>
+    <string name="notification_channel_alert_description">Heads-up banner when you go over your alert speed.</string>
+    <string name="alert_notification_title">Slow down — speed limit exceeded</string>
+    <string name="alert_notification_text">%1$d km/h in a %2$d km/h limit</string>
+    <string name="alert_notification_big">You are %1$d km/h over the limit. Please slow down.</string>
+
+    <string name="location_permission_required">Location permission is required to measure speed.</string>
+    <string name="gps_off_title">Location is turned off</string>
+    <string name="gps_off_message">Speed Alert needs GPS to measure your speed. Turn on location, then tap Start again.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="could_not_open_settings">Could not open settings</string>
+    <string name="could_not_start_service">Could not start speed tracking</string>
+    <string name="battery_settings">Battery optimization</string>
+</resources>
