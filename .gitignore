@@ -24,6 +24,7 @@ captures/
 *.key
 *.env
 secrets.properties
+keystore.properties
 
 # OS
 .DS_Store

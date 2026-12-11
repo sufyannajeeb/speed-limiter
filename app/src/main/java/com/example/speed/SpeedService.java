@@ -131,12 +131,11 @@ public class SpeedService extends Service implements LocationListener {
         }
 
         try {
-            startForeground(NOTIFICATION_ID, buildNotification(
-                            Math.round(smoothedSpeedKmh),
-                            AppPrefs.getSpeedLimit(this),
-                            currentGpsStatus(),
-                            false),
-                    ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION);
+            startForegroundCompat(buildNotification(
+                    Math.round(smoothedSpeedKmh),
+                    AppPrefs.getSpeedLimit(this),
+                    currentGpsStatus(),
+                    false));
         } catch (Exception e) {
             Log.e(TAG, "Unable to start foreground service", e);
             stopSelf();
@@ -157,6 +156,15 @@ public class SpeedService extends Service implements LocationListener {
 
         startTracking();
         return START_STICKY;
+    }
+
+    private void startForegroundCompat(Notification notification) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            startForeground(NOTIFICATION_ID, notification,
+                    ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION);
+        } else {
+            startForeground(NOTIFICATION_ID, notification);
+        }
     }
 
     private void startTracking() {
@@ -376,8 +384,12 @@ public class SpeedService extends Service implements LocationListener {
                 vibrator = (Vibrator) getSystemService(Context.VIBRATOR_SERVICE);
             }
             if (vibrator != null && vibrator.hasVibrator()) {
-                vibrator.vibrate(VibrationEffect.createWaveform(
-                        new long[]{0L, 350L, 180L, 350L}, -1));
+                long[] pattern = {0L, 350L, 180L, 350L};
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                    vibrator.vibrate(VibrationEffect.createWaveform(pattern, -1));
+                } else {
+                    vibrator.vibrate(pattern, -1);
+                }
             }
         } catch (Exception e) {
             Log.w(TAG, "Vibration failed", e);
@@ -487,6 +499,9 @@ public class SpeedService extends Service implements LocationListener {
     }
 
     private void createNotificationChannel() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
+            return;
+        }
         NotificationManager manager = getSystemService(NotificationManager.class);
         if (manager == null) {
             return;
@@ -541,7 +556,11 @@ public class SpeedService extends Service implements LocationListener {
                 .apply();
         broadcastState(GPS_STOPPED);
 
-        stopForeground(STOP_FOREGROUND_REMOVE);
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+            stopForeground(STOP_FOREGROUND_REMOVE);
+        } else {
+            stopForeground(true);
+        }
         super.onDestroy();
     }
 
