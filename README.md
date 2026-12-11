@@ -8,7 +8,7 @@ a foreground service, including with the screen off or the app closed.
 
 - Live GPS speedometer in km/h with accuracy indicator
 - Configurable alert speed limit (5–300 km/h) from the in-app settings menu
-- Alert audio: bundled `pari_4ePAuRkc.mp3` by default, or pick any audio file
+- Alert audio: bundled `4ePAuRkc.mp3` by default, or pick any audio file
   on the phone with the system file picker
 - Plays on the alarm audio channel so the alert is heard on silent mode
 - Optional vibration on alert
